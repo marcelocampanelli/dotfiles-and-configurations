@@ -1,16 +1,27 @@
-theme = Cursor Dark
+# Theme
+theme = TokyoNight
+
+# Font
 font-family = "JetBrainsMono Nerd Font"
 font-size = 12
 cursor-style = underline
 
-window-padding-x = 10
-window-padding-y = 10
-window-theme = system
+# Window
+window-decoration = none
+window-padding-x = 5
+window-padding-y = 5
+window-theme = dark
+gtk-tabs-location = hidden
+
+# Background
 background-opacity = 0.95
 background-blur-radius = 20
 
-
+# Behavior
 shell-integration = zsh
 copy-on-select = true
 confirm-close-surface = false
 mouse-hide-while-typing = true
+
+# Zellij
+command = /usr/bin/zsh -ilc 'exec zellij'
